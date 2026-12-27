@@ -1,6 +1,6 @@
 name: astrbot_plugin_jipiao
-display_name: 机票低价监控
-desc: 携程国内单程机票监控，复用登录会话；默认直飞，经停与中转独立设置，保留原任务、价格策略及 QQ 提醒。
+display_name: 携程机票低价监控
+desc: 监控携程国内单程机票，按航司、直飞、经停和中转筛选航班。支持目标价提醒、37% 观察策略和 QQ 主动通知。
 version: v0.7.3
 author: qihang518887
 astrbot_version: ">=4.29.1"
